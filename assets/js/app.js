@@ -1075,10 +1075,10 @@ document.addEventListener('DOMContentLoaded', () => {
          navigator.share({
              title: 'Game Berburu THR Ramadan 🌙',
              text: text,
-             url: window.location.href
+             url: 'https://thr.hikode.cloud'
          }).catch(() => {});
       } else {
-         navigator.clipboard.writeText(window.location.href);
+         navigator.clipboard.writeText('https://thr.hikode.cloud');
          alert('Link game berhasil disalin ke clipboard! 📋 Bagikan ke temanmu.');
       }
     });
